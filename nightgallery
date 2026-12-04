@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+    <div class="tv-static">
+<head>
+<link rel="stylesheet" href="style.css">
+<title>TV Club</title>
+</head>
+        <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+        }
+
+        body {
+            background: black;
+            color: white;
+        }
+
+        .container {
+            position: top;
+            overflow: hidden;
+        }
+
+        .title {
+            font-size: 96px;
+            color: white;
+        }
+
+        .content {
+            /*height: 100vh;*/
+            display: grid;
+            position: top;
+            place-items: center;
+
+            z-index: 5;
+            position: relative;
+        }
+
+        .fuzzy-overlay {
+            position: absolute;
+            inset: -200%;
+            background-image: url("noise.png");
+            opacity: 25%;
+            z-index: 0;
+            /* pointer-events: none; */
+
+            animation: shift 0.2s linear infinite both;
+        }
+
+        @keyframes shift {
+            0% {
+                transform: translateX(10%) translateY(10%);
+            }
+
+            100% {
+                transform: translateX(-10%) translateY(-10%);
+            }
+        }
+    </style>
+<body>
+    <div class="container">
+        <div class="content">
+               <a href="index.html">
+            <h2 class="title">TV Club</h2>
+                   </a>
+            <br>
+            <br>
+            <br>
+            <img src="nightgallery.png" width="500px>
+            <br>
+            <br>
+              <p style="text-align: center;">
+        S1 E01 SEG2 “Eyes” (11.08.69)<br>
+        S1 E14 SEG1 “They’re Tearing Down Tim Riley’s Bar” (03.01.72)<br>
+        S2 E15 SEG1 “Green Fingers” (01.05.72)<br>
+        S2 E22 SEG1 “The Caterpillar” (03.01.72)<br>
+        S2 E16 SEG1 “Lindman's Catch” (01.12.72)<br>
+        S2 E21 SEG1 “Sins of the Fathers” (02.23.72)<br>
+        S2 E29 SEG4 “Hells Bells” (02.23.72)<br>  
+            <br>
+            <br>
+                  We met on 10/24/26 and 11/6/26 to discuss these episodes.
+            <br>
+            <br>
+            <br>
+            <div class="button-container">
+
+                  <a href="gallery.html"<button class="button">
+             Image Gallery</button> </a>
+                <br>
+            </div>
+            <br>
+            </p>
+            <br>
+            <br>
+            <br>
+        </div>
+    </div>
+    <div class="fuzzy-overlay"></div>
+    </div>
+</body>
+
+</html>
